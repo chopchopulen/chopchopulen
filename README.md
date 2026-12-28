@@ -11,10 +11,5 @@ Applied Mathematics and Computer Science at UC Berkeley.
 | [**rmt-covariance-cleaning**](https://github.com/chopchopulen/rmt-covariance-cleaning) | Random matrix theory for covariance estimation. Six estimator families (seven cleaning configurations) implemented from the source papers; the kernel rotationally-invariant estimator beats the sample covariance on 97 of 97 walk-forward folds across 63 years of survivorship-free data. |
 | [**prosperity-bot**](https://github.com/chopchopulen/prosperity-bot) | IMC Prosperity 4 algorithmic trading bot. Top 500 globally, solo, of 19,000+ teams. |
 
-### Also
-
-Vehicle dynamicist on Berkeley Formula Racing — I own the team's
-tire and vehicle-dynamics data infrastructure, which means Magic Formula tire fitting and a
-10,000-line MATLAB lap simulator. 10th overall at FSAE Michigan 2026.
 
 Reach me at harryzhang_@berkeley.edu · [LinkedIn](https://linkedin.com/in/harrytzhang)
