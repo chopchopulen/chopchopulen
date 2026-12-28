@@ -1,14 +1,6 @@
 ## Harry Zhang
 
-Applied Mathematics and Computer Science at UC Berkeley. I build quantitative research systems
-and then try to break them.
-
-Most of what I work on is market microstructure and statistical estimation — order book
-reconstruction, market making, volatility forecasting, covariance cleaning. A recurring theme
-across these repos is that each one contains a `FINAL_NUMBERS.md` recording what the project can
-and cannot claim, including the results I had to retire after auditing my own work. Several of
-those audits overturned the headline result. Those sections are the part I'd point at first.
-
+Applied Mathematics and Computer Science at UC Berkeley. 
 ### Projects
 
 | repo | what it is |
